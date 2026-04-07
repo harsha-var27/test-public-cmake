@@ -3,3 +3,9 @@
 venv/
 __pycache__/
 *.pyc
+
+# CMake
+build/
+out/
+cmake-build-*/
+CMakeUserPresets.json
